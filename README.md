@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Repository Consolidated:** Active development and prebuilt Windows x64 IDA Pro 9.5+ binaries have moved to [**ProximaV/ida-suite**](https://github.com/ProximaV/ida-suite) (see [$(System.Collections.DictionaryEntry.Value)](https://github.com/ProximaV/ida-suite/tree/main/architectures/mep/mepulator) and [**Releases**](https://github.com/ProximaV/ida-suite/releases)).
+
 # mepulator
 
 PS Vita F00D / Toshiba MeP C5 emulator, standalone GDB RSP server, and integrated IDA Pro 9.x debugger plugin (`mepdbg.dll`).
